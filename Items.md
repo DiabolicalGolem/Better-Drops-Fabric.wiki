@@ -7,7 +7,7 @@
 - [Cooked Chevon](#cooked-chevon)
 - [Cooked Feline](#cooked-feline)
 - [Cooked Jingle Meat](#cooked-jingle-meat)
-- [Cooked Piglin](#cooked-piglinpiglin-brute)
+- [Cooked Piglin](#cooked-piglin-)
 - Cooked Sniffer Leg
 - Cooked Villager
 - Cuisses De Grenouilles
@@ -26,7 +26,7 @@
 - Raw Bee
 - [Raw Camel](raw-camel)
 - Raw Feline
-- [Raw Piglin](#raw-piglinpiglin-brute
+- [Raw Piglin](#raw-piglin-)
 - Raw Villager
 - [Silent Stew](#silent-stew)
 - Sniffer Leg
@@ -66,7 +66,7 @@ Gives 3 nutrition and 0.3f saturation.
 
 This meat is in the middle of the two extremes of [Allay](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#allay) meals ([Jingle Meat](#Jingle-Meat), and [Silent Stew](#Silent-Stew)). While the others give the [Silent]() and [Loud]() effects, Cooked Jingle Meat doesn't affect the player at all. Instead, it has \[x\] nutrition and \[x\] saturation.
 
-## Cooked Piglin/Piglin Brute (!)
+## Cooked Piglin (!)
 
 Gives 4 nutrition and 0.4f saturation. When in inventory, \[will cause\] Piglins to flee and Piglin Brutes to be agro.
 
@@ -82,7 +82,7 @@ The [Armadillo](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs
 
 Raw Camel is dropped by the [Camel](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#camel). When eaten, it gives 3 nutrition and 0.3f saturation. It has a 60% chance of giving the player hunger for 10 seconds.
 
-## Raw Piglin/Piglin Brute
+## Raw Piglin (!)
 
 Gives 2 nutrition and 0.2f saturation. Has a 60% chance of giving hunger for 10 seconds. When in inventory \[will cause\] both Piglins and Piglin Brutes to agro.
 
