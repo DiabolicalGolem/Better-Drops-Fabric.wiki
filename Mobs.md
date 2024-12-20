@@ -22,7 +22,7 @@
 
 ## Allay
 
-When killed, the Allay drops anywhere from 0-1 [Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#jingle-meat). If killed by fire, it instead drops [Cooked Jingle Meat]()
+When killed, the Allay drops anywhere from 0-1 [Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#jingle-meat). If killed by fire, it instead drops [Cooked Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#cooked-jingle-meat-)
 
 ## Armadillo
 
@@ -30,7 +30,7 @@ The Armadillo drops [Raw Armadillo](https://github.com/DiabolicalGolem/Better-Dr
 
 ## Axolotl
 
-Each axolotl has 6 gills, so it can drop between 1-3 [Axolotl Gill]() or up to all 6 when killed with looting.
+Each axolotl has 6 gills, so it can drop between 1-3 [Axolotl Gill](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#axolotl-gill-) or up to all 6 when killed with looting.
 
 ## Bee
 
@@ -42,7 +42,7 @@ When killed, the Bat drops 1-2 [Bat Wings]().
 
 ## Camel
 
-The camel drops between 1-3 [Raw Camel]() when killed.
+The camel drops between 1-3 [Raw Camel](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-camel) when killed.
 
 ## Cat/Ocelot
 
@@ -66,11 +66,11 @@ When killed, Frogs have a 100% chance of dropping 1 pair of [Frog Legs]().
 
 ## Goat
 
-Goats drop between 1-2 pieces of [Chevon]() when killed.
+Goats drop between 1-2 pieces of [Chevon](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#chevon) when killed.
 
 ## Piglin/Piglin Brute
 
-The Piglin and Piglin Brute both have a chance to drop their actual heads (vanilla behaviour) or 1 [Raw Piglin]() when killed.
+The Piglin and Piglin Brute both have a chance to drop their actual heads (vanilla behaviour) or 1 [Raw Piglin](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-piglin) when killed.
 
 ## Sniffer
 
