@@ -19,6 +19,7 @@
 - [Vex](#vex)
 - [Villager](#villager)
 
+---
 
 ## Allay
 
