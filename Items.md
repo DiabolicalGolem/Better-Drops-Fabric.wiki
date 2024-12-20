@@ -117,15 +117,15 @@ Gives 1 nutrition and 0.2 saturation. Has an 80% chance to give the player hunge
 
 ## Incorporeal Meat (!)
 
-Gives \[x\] nutrition and \[x\] saturation. When eaten, it \[will allow\] the player to walk through solid blocks.
+Gives \[x\] nutrition and \[x\] saturation. When eaten, it \[will give\] the player the [Incorporeal](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Effects#incorporeal-) effect.
 
 ## Incorporeal Stew (!)
 
-Gives \[x\] nutrition and \[x\] saturation. When eaten, it \[will allow\] the player to walk through solid blocks for much longer than its uncooked variety.
+Gives \[x\] nutrition and \[x\] saturation. When eaten, it \[will give\] the player the [Incorporeal](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Effects#incorporeal-) effect for much longer than its uncooked variety.
 
 ## Jingle Meat (!)
 
-Jingle Meat is dropped by the [Allay](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#allay). When consumed, it \[will give\] the player the [Loud]() effect. It gives \[x\] nutrition and \[x\] saturation.
+Jingle Meat is dropped by the [Allay](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#allay). When consumed, it \[will give\] the player the [Loud](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Effects#loud-) effect. It gives \[x\] nutrition and \[x\] saturation.
 
 ## Popped Bee
 
@@ -157,7 +157,7 @@ Gives 2 nutrition and 0.25f saturation. When eaten, it has a 100% chance of givi
 
 ## Silent Stew (!)
 
-To make Silent Stew, combine [Jingle Meat](#jingle-meat) with a bowl. When consumed, this stew [will grant] the player the [Silent]() effect.
+To make Silent Stew, combine [Jingle Meat](#jingle-meat) with a bowl. When consumed, this stew \[will give\] the player the [Silent](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Effects#silent-) effect.
 
 ## Sniffer Leg
 
