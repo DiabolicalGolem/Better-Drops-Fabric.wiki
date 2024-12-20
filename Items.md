@@ -1,13 +1,13 @@
 # Items:
-- Armadillo Stew
-- Axolotl Gill
-- Chevon
-- Chevon Stew
-- Cooked Camel
-- Cooked Chevon
-- Cooked Feline
-- Cooked Jingle Meat
-- Cooked Piglin
+- [Armadillo Stew](#armadillo-stew)
+- [Axolotl Gill](#axolotl-gill)
+- [Chevon](#chevon)
+- [Chevon Stew](chevon-stew)
+- [Cooked Camel](#cooked-camel)
+- [Cooked Chevon](#cooked-chevon)
+- [Cooked Feline](#cooked-feline)
+- [Cooked Jingle Meat](#cooked-jingle-meat)
+- [Cooked Piglin](#cooked-piglinpiglin-brute)
 - Cooked Sniffer Leg
 - Cooked Villager
 - Cuisses De Grenouilles
@@ -20,32 +20,72 @@
 - Frog Legs
 - Incorporeal Meat
 - Incorporeal Stew
-- [Jingle Meat](#Jingle-Meat)
+- [Jingle Meat](#jingle-meat)
 - Popped Bee
-- Raw Armadillo
+- [Raw Armadillo](#raw-armadillo)
 - Raw Bee
-- Raw Camel
+- [Raw Camel](raw-camel)
 - Raw Feline
-- Raw Piglin
+- [Raw Piglin](#raw-piglinpiglin-brute
 - Raw Villager
-- Silent Stew
+- [Silent Stew](#silent-stew)
 - Sniffer Leg
 - Tadpole
 
 ---
 
-# Cooked Jingle Meat
+## Armadillo Stew
 
-This meat is in the middle of the two extremes of [Allay]() meals ([Jingle Meat](#Jingle-Meat), and [Silent Stew](#Silent-Stew)). While the others give the [Silent]() and [Loud]() effects, Cooked Jingle Meat doesn't affect the player at all. Instead, it has \[x\] nutrition and \[x\] saturation.
+To make Armadillo Stew, combine [Raw Armadillo](#raw-armadillo) with a bowl. When eaten, this stew gives 4 nutrition and 0.6f saturation.
 
-# Jingle Meat
+## Axolotl Gill (!)
 
-Jingle Meat is dropped by the [Allay](). When consumed, it \[will give\] the player the [Loud]() effect.
+This item is dropped by the [Axolotl](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#axolotl). When consumed, it gives the player \[x\] (minutes/seconds) of Water Breathing. Axolotl Gills give 1 nutrition and 0 saturation. They are always edible.
 
-# Raw Armadillo
+## Chevon
 
-The Armadillo drops between 1-2 Raw Armadillo when killed. It has 3 nutrition and 0.25f saturation. When eaten, it has a 60% chance of giving the player hunger for 10 seconds.
+Chevon is the French name for [Goat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#goat) meat. When eaten, Chevon gives 2 nutrition and 0.2f saturation. It also has a 50% chance of giving the player hunger for 10 seconds.
 
-# Silent Stew
+## Chevon Stew
 
-When consumed, this stew [will grant] the player the [Silent]() effect.
+To make Chevon Stew, combine [Chevon](#chevon) with a bowl. When eaten, Chevon Stew gives 5 nutrition and 0.6f saturation.
+
+## Cooked Camel
+
+Cooked Camel gives 9 nutrition and 0.8f saturation.
+
+## Cooked Chevon
+
+This meat gives 4 nutrition and 0.4f saturation.
+
+## Cooked Feline
+
+Gives 3 nutrition and 0.3f saturation.
+
+## Cooked Jingle Meat (!)
+
+This meat is in the middle of the two extremes of [Allay](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#allay) meals ([Jingle Meat](#Jingle-Meat), and [Silent Stew](#Silent-Stew)). While the others give the [Silent]() and [Loud]() effects, Cooked Jingle Meat doesn't affect the player at all. Instead, it has \[x\] nutrition and \[x\] saturation.
+
+## Cooked Piglin/Piglin Brute (!)
+
+Gives 4 nutrition and 0.4f saturation. When in inventory, \[will cause\] Piglins to flee and Piglin Brutes to be agro.
+
+## Jingle Meat (!)
+
+Jingle Meat is dropped by the [Allay](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#allay). When consumed, it \[will give\] the player the [Loud]() effect. It gives \[x\] nutrition and \[x\] saturation.
+
+## Raw Armadillo
+
+The [Armadillo](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#armadillo) drops between 1-2 Raw Armadillo when killed. It has 3 nutrition and 0.25f saturation. When eaten, it has a 60% chance of giving the player hunger for 10 seconds.
+
+## Raw Camel
+
+Raw Camel is dropped by the [Camel](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#camel). When eaten, it gives 3 nutrition and 0.3f saturation. It has a 60% chance of giving the player hunger for 10 seconds.
+
+## Raw Piglin/Piglin Brute
+
+Gives 2 nutrition and 0.2f saturation. Has a 60% chance of giving hunger for 10 seconds. When in inventory \[will cause\] both Piglins and Piglin Brutes to agro.
+
+## Silent Stew (!)
+
+To make Silent Stew, combine [Jingle Meat](#jingle-meat) with a bowl. When consumed, this stew [will grant] the player the [Silent]() effect.
