@@ -1,0 +1,33 @@
+# Items:
+- Armadillo Stew
+- Axolotl Gill
+- Chevon
+- Chevon Stew
+- Cooked Camel
+- Cooked Chevon
+- Cooked Feline
+- Cooked Jingle Meat
+- Cooked Piglin
+- Cooked Sniffer Leg
+- Cooked Villager
+- Cuisses De Grenouilles
+- Dolphin Fin
+- Dolphin Stew
+- Ender Carapace
+- Ender Stew
+- Fox Tail
+- Fox Tail Stew
+- Frog Legs
+- Incorporeal Meat
+- Incorporeal Stew
+- Jingle Meat
+- Popped Bee
+- Raw Armadillo
+- Raw Bee
+- Raw Camel
+- Raw Feline
+- Raw Piglin
+- Raw Villager
+- Silent Stew
+- Sniffer Leg
+- Tadpole
