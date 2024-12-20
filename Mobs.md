@@ -1,4 +1,4 @@
-# Included Mobs
+# Included Mobs:
 - [Allay](#allay)
 - [Armadillo](#armadillo)
 - [Axolotl](#axolotl)
