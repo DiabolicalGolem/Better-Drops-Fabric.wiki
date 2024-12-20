@@ -28,6 +28,10 @@ When killed, the Allay drops anywhere from 0-1 [Jingle Meat](https://github.com/
 
 The Armadillo drops [Raw Armadillo](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-armadillo) when killed.
 
+## Axolotl
+
+Each axolotl has 6 gills, so it can drop between 1-3 [Axolotl Gill]() or up to all 6 when killed with looting.
+
 ## Bee
 
 Bees are pretty simple, so they have a 100% chance of dropping 1 [Raw Bee]().
