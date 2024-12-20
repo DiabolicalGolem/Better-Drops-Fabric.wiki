@@ -34,11 +34,11 @@ Each axolotl has 6 gills, so it can drop between 1-3 [Axolotl Gill](https://gith
 
 ## Bee
 
-Bees are pretty simple, so they have a 100% chance of dropping 1 [Raw Bee]().
+Bees are pretty simple, so they have a 100% chance of dropping 1 [Raw Bee](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-bee).
 
 ## Bat
 
-When killed, the Bat drops 1-2 [Bat Wings]().
+When killed, the Bat drops 1-2 [Bat Wing](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#bat-wing).
 
 ## Camel
 
@@ -46,23 +46,23 @@ The camel drops between 1-3 [Raw Camel](https://github.com/DiabolicalGolem/Bette
 
 ## Cat/Ocelot
 
-Both the Cat and the Ocelot drop between 1-4 [Raw Feline]() when killed.
+Both the Cat and the Ocelot drop between 1-4 [Raw Feline](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-feline) when killed.
 
 ## Dolphin
 
-The Dolphin drops between 0-1 [Dolphin Fin]() when killed.
+The Dolphin drops between 0-1 [Dolphin Fin](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#dolphin-fin) when killed.
 
 ## Endermite
 
-Endermites drop between 0-1 [Ender Carapaces]() when killed.
+Endermites drop between 0-1 [Ender Carapace](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#ender-carapace-) when killed.
 
 ## Fox
 
-Foxes drop between 0-1 [Fox Tail]() when killed.
+Foxes drop between 0-1 [Fox Tail](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#fox-tail) when killed.
 
 ## Frog
 
-When killed, Frogs have a 100% chance of dropping 1 pair of [Frog Legs]().
+When killed, Frogs have a 100% chance of dropping 1 pair of [Frog Legs](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#frog-legs).
 
 ## Goat
 
@@ -74,16 +74,16 @@ The Piglin and Piglin Brute both have a chance to drop their actual heads (vanil
 
 ## Sniffer
 
-Due to its many legs, the Sniffer can drop from anywhere between 1-3 [Sniffer Legs]() or up to 6 when killed with looting.
+Due to its many legs, the Sniffer can drop from anywhere between 1-3 [Sniffer Legs](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#sniffer-leg) or up to 6 when killed with looting.
 
 ## Tadpole
 
-The Tadpole drops 1 [Tadpole]() 100% of the time when killed.
+The Tadpole drops 1 [Tadpole](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#tadpole) 100% of the time when killed.
 
 ## Vex
 
-The Vex drops between 0-1 [Incorporeal Meat]() when killed.
+The Vex drops between 0-1 [Incorporeal Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#incorporeal-meat-) when killed.
 
 ## Villager
 
-The Villager drops 1 [Raw Villager]() only when killed by the player; otherwise, it drops 0.
+The Villager drops 1 [Raw Villager](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-villager-) only when killed by the player; otherwise, it drops 0.
