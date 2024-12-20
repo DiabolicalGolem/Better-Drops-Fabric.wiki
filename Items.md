@@ -1,6 +1,7 @@
 # Items:
 - [Armadillo Stew](#armadillo-stew)
 - [Axolotl Gill](#axolotl-gill)
+- [Bat Wing](#bat-wing)
 - [Chevon](#chevon)
 - [Chevon Stew](chevon-stew)
 - [Cooked Camel](#cooked-camel)
@@ -11,26 +12,26 @@
 - Cooked Sniffer Leg
 - Cooked Villager
 - Cuisses De Grenouilles
-- Dolphin Fin
+- [Dolphin Fin](#dolphin-fin)
 - Dolphin Stew
-- Ender Carapace
+- [Ender Carapace](#ender-carapace)
 - Ender Stew
-- Fox Tail
+- [Fox Tail](#fox-tail)
 - Fox Tail Stew
-- Frog Legs
-- Incorporeal Meat
+- [Frog Legs](#frog-legs)
+- [Incorporeal Meat](#incorporeal-meat-)
 - Incorporeal Stew
 - [Jingle Meat](#jingle-meat)
 - Popped Bee
 - [Raw Armadillo](#raw-armadillo)
-- Raw Bee
+- [Raw Bee](#raw-bee)
 - [Raw Camel](raw-camel)
-- Raw Feline
+- [Raw Felin](#raw-feline)
 - [Raw Piglin](#raw-piglin-)
-- Raw Villager
+- [Raw Villager](#raw-villager)
 - [Silent Stew](#silent-stew)
-- Sniffer Leg
-- Tadpole
+- [Sniffer Leg](#sniffer-leg)
+- [Tadpole](#tadpole)
 
 ---
 
@@ -41,6 +42,10 @@ To make Armadillo Stew, combine [Raw Armadillo](#raw-armadillo) with a bowl. Whe
 ## Axolotl Gill (!)
 
 This item is dropped by the [Axolotl](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#axolotl). When consumed, it gives the player \[x\] (minutes/seconds) of Water Breathing. Axolotl Gills give 1 nutrition and 0 saturation. They are always edible.
+
+## Bat Wing
+
+Gives 1 nutrition and 0 saturation. Has a 70% chance to give the player hunger and a 70% chance to give the player nausia--both for 10 seconds.
 
 ## Chevon
 
@@ -70,6 +75,26 @@ This meat is in the middle of the two extremes of [Allay](https://github.com/Dia
 
 Gives 4 nutrition and 0.4f saturation. When in inventory, \[will cause\] Piglins to flee and Piglin Brutes to be agro.
 
+## Dolphin Fin
+
+Gives 2 nutrition and 0 saturation.
+
+## Ender Carapace (!)
+
+Gives 1 nutrition and 0.1f saturation. Possibly teleports player?
+
+## Fox Tail
+
+Gives 0 nutrition and 0.1f saturation. Is always edible.
+
+## Frog Legs
+
+Gives 1 nutrition and 0.2 saturation. Has an 80% chance to give the player hunger for 10 seconds.
+
+## Incorporeal Meat (!)
+
+Gives \[x\] nutrition and \[x\] saturation. When eaten, it \[will allow\] the player to walk through solid blocks.
+
 ## Jingle Meat (!)
 
 Jingle Meat is dropped by the [Allay](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#allay). When consumed, it \[will give\] the player the [Loud]() effect. It gives \[x\] nutrition and \[x\] saturation.
@@ -78,14 +103,34 @@ Jingle Meat is dropped by the [Allay](https://github.com/DiabolicalGolem/Better-
 
 The [Armadillo](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#armadillo) drops between 1-2 Raw Armadillo when killed. It has 3 nutrition and 0.25f saturation. When eaten, it has a 60% chance of giving the player hunger for 10 seconds.
 
+## Raw Bee
+
+Gives 0 nutrition and 0.2f saturation. Has an 80% chance to give the player poison for 10 seconds.
+
 ## Raw Camel
 
 Raw Camel is dropped by the [Camel](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Mobs#camel). When eaten, it gives 3 nutrition and 0.3f saturation. It has a 60% chance of giving the player hunger for 10 seconds.
+
+## Raw Feline
+
+Gives 1 nutrition and 0.15 saturation. Has a 60% chance to give the player hunger for 10 seconds.
 
 ## Raw Piglin (!)
 
 Gives 2 nutrition and 0.2f saturation. Has a 60% chance of giving hunger for 10 seconds. When in inventory \[will cause\] both Piglins and Piglin Brutes to agro.
 
+## Raw Villager
+
+Gives 2 nutrition and 0.25f saturation. When eaten, it has a 100% chance of giving the player Bad Omen for an infinite amount of time.
+
 ## Silent Stew (!)
 
 To make Silent Stew, combine [Jingle Meat](#jingle-meat) with a bowl. When consumed, this stew [will grant] the player the [Silent]() effect.
+
+## Sniffer Leg
+
+Gives 2 nutrition and 0.3f saturation. Because its origins most likely come from the Nether, when its meat begins to decompose, it heats up: keeping it perpetually edible.
+
+## Tadpole
+
+Gives 1 nutrition and 0 saturation. Has a 100% chance of giving the player hunger for 10 seconds.
