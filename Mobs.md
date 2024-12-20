@@ -1,0 +1,19 @@
+# Included Mobs
+- Allay
+- Armadillo
+- Axolotl
+- Bee
+- Camel
+- Cat
+- Dolphin
+- Endermite
+- Fox
+- Frog
+- Goat
+- Ocelot
+- Piglin
+- Piglin Brute
+- Sniffer
+- Tadpole
+- Vex
+- Villager
