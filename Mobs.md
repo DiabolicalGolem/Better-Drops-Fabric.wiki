@@ -70,7 +70,7 @@ Goats drop between 1-2 pieces of [Chevon](https://github.com/DiabolicalGolem/Bet
 
 ## Piglin/Piglin Brute
 
-The Piglin and Piglin Brute both have a chance to drop their actual heads (vanilla behaviour) or 1 [Raw Piglin](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-piglin) when killed.
+The Piglin and Piglin Brute both have a chance to drop their actual heads (vanilla behaviour) or 1 [Raw Piglin](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#raw-piglin-) when killed.
 
 ## Sniffer
 
