@@ -76,7 +76,7 @@ The Piglin and Piglin Brute both have a chance to drop their actual heads (Maybe
 
 ## Silverfish
 
-When killed, the Silverfish drops 0-2 [Silverfish Wool](). Drops increase with the Looting enchant.
+When killed, the Silverfish drops 0-2 [Silverfish Wool](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#silverfish-wool-). Drops increase with the Looting enchant.
 
 ## Sniffer
 
