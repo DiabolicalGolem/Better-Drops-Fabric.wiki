@@ -16,6 +16,7 @@
 - [Dolphin Stew](#dolphin-stew-)
 - [Ender Carapace](#ender-carapace--)
 - [Ender Stew](#ender-stew--)
+- [Feline Stew](#feline-stew-)
 - [Fox Tail](#fox-tail-)
 - [Fox Tail Stew](#fox-tail-stew-)
 - [Frog Legs](#frog-legs-)
@@ -102,6 +103,10 @@ Gives 1 nutrition and 0.1f saturation. Possibly teleports player?
 ## Ender Stew (!) ![](https://github.com/DiabolicalGolem/Better-Drops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/item/ender_stew.png)
 
 Gives 3 nutrition and 0.6f saturation. (If Ender Carapaces cause teleportation) Just like how Popped Chorus Fruit loses its teleportation potency, so too does the Ender Stew.
+
+## Feline Stew ![](https://github.com/DiabolicalGolem/Better-Drops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/item/feline_stew.png)
+
+Gives 4 nutrition and 0.6f saturation.
 
 ## Fox Tail ![](https://github.com/DiabolicalGolem/Better-Drops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/item/fox_tail.png)
 
