@@ -165,7 +165,7 @@ Gives 2 nutrition and 0.25f saturation. When eaten, it has a 100% chance of givi
 
 To make Silent Stew, combine [Jingle Meat](#jingle-meat) with a bowl. When consumed, this stew \[will give\] the player the [Silent](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Effects#silent-) effect.
 
-## Silverfish Wool![](https://github.com/DiabolicalGolem/Better-Dops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/itsm/silverfish Wool.png)
+## Silverfish Wool![](https://github.com/DiabolicalGolem/Better-Dops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/itsm/silverfish_wool.png)
 
 Silverfish drop anywhere from 0-3 Silverfish Wool when killed. 3 can be crafted together to make 1 iron nugget.
 
