@@ -45,7 +45,7 @@ This item is dropped by the [Axolotl](https://github.com/DiabolicalGolem/Better-
 
 ## Bat Wing ![](https://github.com/DiabolicalGolem/Better-Drops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/item/bat_wing.png)
 
-Gives 1 nutrition and 0 saturation. Has a 70% chance to give the player hunger and a 70% chance to give the player nausia--both for 10 seconds.
+Gives 1 nutrition and 0 saturation. Has a 70% chance to give the player hunger and a 70% chance to give the player nausia--both for 10 seconds. Always edible.
 
 ## Chevon ![](https://github.com/DiabolicalGolem/Better-Drops-Fabric/blob/main/src/main/resources/assets/betterdrops/textures/item/chevon.png)
 
