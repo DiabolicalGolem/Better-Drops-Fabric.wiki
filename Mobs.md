@@ -24,7 +24,7 @@
 
 ## Allay
 
-When killed, the Allay drops anywhere from 0-1 [Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#jingle-meat-). If killed by fire, it instead drops [Cooked Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#cooked-jingle-meat--).
+When killed, the Allay drops anywhere from 0-1 [Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#jingle-meat--). If killed by fire, it instead drops [Cooked Jingle Meat](https://github.com/DiabolicalGolem/Better-Drops-Fabric/wiki/Items#cooked-jingle-meat--).
 
 ## Armadillo
 
